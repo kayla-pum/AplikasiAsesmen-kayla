@@ -4,5 +4,11 @@
     <color name="white">#FFFFFFFF</color>
     <color name="pink">#FFE5E7</color>
     <color name="krem">#F9DCC0</color>
+    <color name="Navy">#162660</color>
+    <color name="gelap">#121212</color>
+
+    <color name="royalblue">#112250</color>
     <color name="olivegreen">#808000</color>
+    <color name="powderBlue">#D0E6FD</color>
+    <color name="bone">#F1E4D1</color>
 </resources>

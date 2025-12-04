@@ -3,6 +3,11 @@
     <style name="Base.Theme.Aplikasipertama" parent="Theme.Material3.DayNight.NoActionBar">
         <!-- Customize your dark theme here. -->
         <!-- <item name="colorPrimary">@color/my_dark_primary</item> -->
-        <item name="colorPrimary">@color/white</item>
+        <item name="colorPrimary">@color/powderBlue</item>
+        <item name="android:windowBackground">@color/gelap</item>
+        <item name="colorSurface">@color/powderBlue</item>
+        <item name="android:textColorPrimary">@color/bone</item>
+        <item name="android:textColorSecondary">@color/bone</item>
+        <item name="android:textColorTertiary">@color/bone</item>
     </style>
 </resources>

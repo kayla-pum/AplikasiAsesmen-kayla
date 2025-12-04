@@ -12,6 +12,21 @@
         android:supportsRtl="true"
         android:theme="@style/Base.Theme.Aplikasipertama">
         <activity
+            android:name=".nota"
+            android:exported="false" />
+        <activity
+            android:name=".Profile"
+            android:exported="false" />
+        <activity
+            android:name=".newEcommerse"
+            android:exported="false" />
+        <activity
+            android:name=".newecommerse"
+            android:exported="false" />
+        <activity
+            android:name=".Nature"
+            android:exported="false" />
+        <activity
             android:name=".kalkulator"
             android:exported="false" />
         <activity

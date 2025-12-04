@@ -15,7 +15,7 @@
         <ImageView
             android:layout_width="120dp"
             android:layout_height="120dp"
-            android:src="@drawable/farmer"
+            android:src="@drawable/pixel"
             android:id="@+id/foro"
             tools:ignore="ContentDescription"
             app:layout_constraintEnd_toEndOf="parent"
@@ -27,9 +27,9 @@
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:layout_marginTop="16dp"
-            android:text="Farmer sense"
+            android:text="Kayla Project"
+            android:fontFamily="monospace"
             android:textAlignment="center"
-            android:textColor="@android:color/black"
             android:textSize="28sp"
             android:textStyle="bold"
             app:layout_constraintEnd_toEndOf="parent"
@@ -62,6 +62,7 @@
                     android:layout_height="wrap_content"
                     android:focusable="false"
                     android:textSize="48dp"
+                    android:textStyle="bold"
                     android:clickable="false"
                     android:text="Menu Utama" />
 
@@ -94,15 +95,14 @@
                             <ImageView
                                 android:layout_width="70dp"
                                 android:layout_height="70dp"
-                                android:src="@drawable/angin"
+                                android:src="@drawable/form"
                                 tools:ignore="ContentDescription" />
 
                             <TextView
                                 android:layout_width="wrap_content"
                                 android:layout_height="wrap_content"
                                 android:layout_marginTop="8dp"
-                                android:text="Iklim Cuaca"
-                                android:textColor="@android:color/white"
+                                android:text="Form"
                                 android:textStyle="bold"/>
                         </LinearLayout>
                     </androidx.cardview.widget.CardView>
@@ -127,14 +127,14 @@
                             <ImageView
                                 android:layout_width="70dp"
                                 android:layout_height="70dp"
-                                android:src="@drawable/kalender"
+                                android:src="@drawable/shop_4563694"
                                 tools:ignore="ContentDescription" />
 
                             <TextView
                                 android:layout_width="wrap_content"
                                 android:layout_height="wrap_content"
                                 android:layout_marginTop="8dp"
-                                android:text="Kalender"
+                                android:text="E-commerse"
                                 android:textColor="@android:color/white"
                                 android:textStyle="bold"/>
                         </LinearLayout>
@@ -167,6 +167,7 @@
                     android:layout_height="wrap_content"
                     android:focusable="false"
                     android:clickable="false"
+                    android:textStyle="bold"
                     android:textSize="48dp"
                     android:text="Menu Lain" />
 
@@ -198,14 +199,14 @@
                             <ImageView
                                 android:layout_width="70dp"
                                 android:layout_height="70dp"
-                                android:src="@drawable/manusia"
+                                android:src="@drawable/temperature"
                                 tools:ignore="ContentDescription" />
 
                             <TextView
                                 android:layout_width="wrap_content"
                                 android:layout_height="wrap_content"
                                 android:layout_marginTop="8dp"
-                                android:text="Pegawai"
+                                android:text="Konversi Suhu"
                                 android:textColor="@android:color/white"
                                 android:textStyle="bold"/>
                         </LinearLayout>
@@ -217,7 +218,7 @@
                         android:layout_marginStart="8dp"
                         android:layout_weight="1"
                         android:id="@+id/galeri"
-                        app:cardBackgroundColor="#AB47BC"
+                        app:cardBackgroundColor="@color/powderBlue"
                         app:cardCornerRadius="16dp"
                         app:cardElevation="4dp">
 
@@ -231,14 +232,14 @@
                             <ImageView
                                 android:layout_width="70dp"
                                 android:layout_height="70dp"
-                                android:src="@drawable/camera"
+                                android:src="@drawable/calculator_5440294"
                                 tools:ignore="ContentDescription" />
 
                             <TextView
                                 android:layout_width="wrap_content"
                                 android:layout_height="wrap_content"
                                 android:layout_marginTop="8dp"
-                                android:text="Galeri"
+                                android:text="Kalkulator"
                                 android:textColor="@android:color/white"
                                 android:textStyle="bold"/>
                         </LinearLayout>
@@ -271,6 +272,8 @@
                     android:layout_height="wrap_content"
                     android:focusable="false"
                     android:clickable="false"
+                    android:textStyle="bold"
+
                     android:textSize="48dp"
                     android:text="Menu Tambahan"/>
 
@@ -302,14 +305,14 @@
                             <ImageView
                                 android:layout_width="70dp"
                                 android:layout_height="70dp"
-                                android:src="@drawable/moneybag"
+                                android:src="@drawable/pixel"
                                 tools:ignore="ContentDescription" />
 
                             <TextView
                                 android:layout_width="wrap_content"
                                 android:layout_height="wrap_content"
                                 android:layout_marginTop="8dp"
-                                android:text="Penjualan"
+                                android:text="Profile"
                                 android:textColor="@android:color/white"
                                 android:textStyle="bold"/>
                         </LinearLayout>
