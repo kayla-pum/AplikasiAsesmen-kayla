@@ -18,7 +18,7 @@
     <TextView
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="Form Pendaftaran"
+        android:text="@string/Form"
         android:textSize="40dp"
         android:layout_marginTop="10dp"
         android:layout_gravity="center"
@@ -31,7 +31,7 @@
         android:textSize="25dp"
         android:id="@+id/etnama"
         android:layout_margin="10dp"
-        android:hint="Masukkan nama anda"
+        android:hint="@string/formnama"
         android:layout_gravity="center_horizontal"/>
     <EditText
         android:layout_width="match_parent"
@@ -40,7 +40,7 @@
         android:textSize="25dp"
         android:id="@+id/etalamat"
         android:layout_margin="10dp"
-        android:hint="Masukkan alamat"/>
+        android:hint="@string/formalamat"/>
     <EditText
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
@@ -48,11 +48,11 @@
         android:id="@+id/etNoHP"
         android:textSize="25dp"
         android:layout_margin="10dp"
-        android:hint="Masukkan no HP"/>
+        android:hint="@string/formalamat"/>
     <TextView
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:text="Agama"
+        android:text="@string/agama"
         android:textStyle="bold"
         android:layout_marginStart="6dp"
         android:textSize="20dp"
@@ -68,7 +68,7 @@
     <TextView
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="Jenis Kelamin"
+        android:text="@string/Jenis_kelamin"
         android:textSize="20dp"
         android:textStyle="bold"
         android:layout_marginStart="6dp"/>
@@ -82,11 +82,11 @@
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:id="@+id/perempuan"
-        android:text="Perempuan"/>
+        android:text="@string/perempuan"/>
     <RadioButton
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="Laki-laki"
+        android:text="@string/laki"
         android:id="@+id/laki"/>
     </RadioGroup>
     <TextView
@@ -95,31 +95,31 @@
         android:textSize="20dp"
         android:textStyle="bold"
         android:layout_marginStart="6dp"
-        android:text="Hobi"/>
+        android:text="@string/hobi"/>
     <CheckBox
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:id="@+id/baca"
-        android:text="Membaca"/>
+        android:text="@string/membaca"/>
     <CheckBox
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:id="@+id/nulis"
-        android:text="Menulis"/>
+        android:text="@string/menulis"/>
     <CheckBox
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:id="@+id/renang"
-        android:text="Berenang"/>
+        android:text="@string/berenang"/>
     <CheckBox
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:id="@+id/tapa"
-        android:text="Bertapa"/>
+        android:text="@string/bertapa"/>
     <Button
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:text="Simpan"
+        android:text="@string/simpan"
         android:id="@+id/simpan"
         android:layout_gravity="center"/>
     </LinearLayout>

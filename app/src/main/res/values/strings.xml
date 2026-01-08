@@ -1,18 +1,62 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string name="new_key">apa_aja</string>
     <string name="app_name">Aplikasipertama</string>
-    <string name="sama_semua">Sama semua</string>
-    <string name="semuakitasuka">Semuakitasuka</string>
-    <string name="kayla">Kayla</string>
-    <string name="title_activity_login">LoginActivity</string>
-    <string name="prompt_email">Email</string>
-    <string name="prompt_password">Password</string>
-    <string name="action_sign_in">Sign in or register</string>
-    <string name="action_sign_in_short">Sign in</string>
-    <string name="welcome">"Welcome !"</string>
-    <string name="invalid_username">Not a valid username</string>
-    <string name="invalid_password">Password must be >5 characters</string>
-    <string name="login_failed">"Login failed"</string>
+    <string name="sama_semua" translatable="false">Sama semua</string>
+    <string name="semuakitasuka" translatable="false">Semuakitasuka</string>
+    <string name="kayla" translatable="false">Kayla</string>
+    <string name="title_activity_login" translatable="false">LoginActivity</string>
+    <string name="prompt_email" translatable="false">Email</string>
+    <string name="prompt_password" translatable="false">Password</string>
+    <string name="action_sign_in" translatable="false">Sign in or register</string>
+    <string name="action_sign_in_short" translatable="false">Sign in</string>
+    <string name="welcome" translatable="false">"Welcome !"</string>
+    <string name="invalid_username" translatable="false">Not a valid username</string>
+    <string name="invalid_password" translatable="false">Password must be >5 characters</string>
+    <string name="login_failed" translatable="false">"Login failed"</string>
+    <string name="Jenis_kelamin">"Jenis kelamin"</string>
+    <string name="Menu_utama">"Menu Utama"</string>
+    <string name="Form">"Formulir"</string>
+    <string name="commerse">"Toko Online"</string>
+    <string name="menu_Lain">"Menu Lain"</string>
+    <string name="Konversi">"Konversi Suhu"</string>
+    <string name="Kalkulator">"Kalkulator"</string>
+    <string name="menutambahan">"Menu Tambahan"</string>
+    <string name="Profil">"Profil"</string>
+    <string name="Keluar">"Keluar"</string>
+    <string name="formpendaftaran">"Pendaftaran"</string>
+    <string name="formnama">"Masukkan Nama"</string>
+    <string name="formalamat">"Masukkan Alamat"</string>
+    <string name="formhp">"Masukkan No Telepon"</string>
+    <string name="hp">"No HP</string>
+    <string name="agama">"Agama"</string>
+    <string name="perempuan">"Perempuan"</string>
+    <string name="laki">"Laki-laki"</string>
+    <string name="hobi">"Hobi"</string>
+    <string name="membaca">"Membaca"</string>
+    <string name="menulis">"Menulis"</string>
+    <string name="berenang">"Berenang"</string>
+    <string name="bertapa">"Bertapa"</string>
+    <string name="simpan">"Simpan"</string>
+    <string name="hasil">"Hasil"</string>
+    <string name="nama">"Nama"</string>
+    <string name="alamat">"Alamat"</string>
+    <string name="totalpesanan">"Total Pesanan"</string>
+    <string name="Pembayaran">"Tumai"</string>
+    <string name="hasilbayar">"Pembayaran Sukses!!"</string>
+    <string name="detailpesan">"Detail Pesanan"</string>
+    <string name="total">"total Pembayaran"</string>
+    <string name="tagline">"Bersih Sehat Alami</string>
+    <string name="angka">"Masukkan Nomor"</string>
+    <string name="konvdari">"Dari"</string>
+    <string name="konveto">"Ke"</string>
+    <string name="konversi">"Konversi"</string>
+    <string name="konvhasil">"Hasil"</string>
+    <string name="data">"Data Pribadi"</string>
+    <string name="pendidikan">"Pendidikan"</string>
+    <string name="Sekolah">"Sekolah"</string>
+    <string name="jurusan">"Jurusan"</string>
+    <string name="rpl">"Pengembangan Perangkat Lunak""</string>
 
     <string-array name="agamalist">
         <item>Islam</item>

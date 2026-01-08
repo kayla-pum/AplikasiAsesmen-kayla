@@ -21,12 +21,6 @@
             android:name=".newEcommerse"
             android:exported="false" />
         <activity
-            android:name=".newecommerse"
-            android:exported="false" />
-        <activity
-            android:name=".Nature"
-            android:exported="false" />
-        <activity
             android:name=".kalkulator"
             android:exported="false" />
         <activity

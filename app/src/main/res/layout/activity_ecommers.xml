@@ -550,7 +550,7 @@
             android:id="@+id/total"
             android:layout_width="wrap_content"
             android:layout_height="match_parent"
-            android:text="Total"
+            android:text="@string/totalpesanan"
             android:padding="12dp"
             android:textColor="@color/Navy"
             android:textStyle="bold"
@@ -566,7 +566,7 @@
                 android:id="@+id/rbCash"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:text="Cash / Tunai"
+                android:text="@string/Pembayaran"
                 android:layout_marginBottom="8dp"
                 android:checked="true"
                 android:textColor="@color/Navy"/>

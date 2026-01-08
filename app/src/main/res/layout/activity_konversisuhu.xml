@@ -18,7 +18,7 @@
     <TextView
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="Konversi Suhu"
+        android:text="@string/Konversi"
         android:id="@+id/konversi"
         android:textSize="40dp"
         android:textStyle="bold|italic" />
@@ -65,7 +65,7 @@
             <TextView
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:text="Dari"
+                android:text="@string/konvdari"
                 android:textStyle="bold"
                 android:layout_marginStart="10dp"
                 android:textSize="21dp"
@@ -86,7 +86,7 @@
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:text="Ke"
+                    android:text="@string/konveto"
                     android:textStyle="bold"
                     android:layout_marginStart="10dp"
                     android:textSize="21dp"
@@ -101,7 +101,7 @@
         <Button
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="konversi"
+            android:text="@string/konversi"
             android:id="@+id/btnconvert"
             android:layout_marginTop="100dp"
             android:layout_gravity="center_horizontal"/>
@@ -112,7 +112,7 @@
         android:layout_height="wrap_content"
         app:layout_constraintTop_toBottomOf="@id/mcvks"
         app:layout_constraintStart_toStartOf="parent"
-        android:text="Hasil: "
+        android:text="@string/konvhasil"
         android:textStyle="bold"
         android:id="@+id/tvHasil"
         android:textSize="25dp"

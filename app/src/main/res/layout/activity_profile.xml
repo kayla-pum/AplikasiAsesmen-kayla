@@ -28,7 +28,7 @@
                 <TextView
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
-                    android:text="My Profile"
+                    android:text="@string/Profil"
                     android:textSize="28sp"
                     android:textStyle="bold"
                     android:gravity="center"
@@ -71,7 +71,7 @@
                 <TextView
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
-                    android:text="Data Pribadi"
+                    android:text="@string/data"
                     android:textSize="18sp"
                     android:textStyle="bold"
                     android:layout_marginBottom="12dp" />
@@ -80,7 +80,7 @@
                     android:id="@+id/nama"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
-                    android:text="Nama"
+                    android:text="@string/nama"
                     android:textStyle="bold"
                     android:textSize="13dp" />
                 <TextView
@@ -94,7 +94,7 @@
                     android:id="@+id/gender"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
-                    android:text="Gender"
+                    android:text="@string/Jenis_kelamin"
                     android:textStyle="bold"
                     android:textSize="13dp" />
                 <TextView
@@ -137,7 +137,7 @@
                 <TextView
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
-                    android:text="Pendidikan"
+                    android:text="@string/pendidikan"
                     android:textSize="18sp"
                     android:textStyle="bold"
                     android:layout_marginBottom="12dp" />
@@ -145,7 +145,7 @@
                     android:id="@+id/namasekul"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
-                    android:text="Sekolah"
+                    android:text="@string/Sekolah"
                     android:textStyle="bold"
                     android:textSize="13dp" />
 
@@ -161,14 +161,14 @@
                     android:id="@+id/namajurus"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
-                    android:text="Jurusan"
+                    android:text="@string/jurusan"
                     android:textStyle="bold"
                     android:textSize="13dp" />
                 <TextView
                     android:id="@+id/jurusan"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
-                    android:text="Rekayasa Perangkat Lunak"
+                    android:text="@string/rpl"
                     android:textSize="16dp" />
 
 

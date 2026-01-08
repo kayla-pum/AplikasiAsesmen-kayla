@@ -64,7 +64,7 @@
                     android:textSize="48dp"
                     android:textStyle="bold"
                     android:clickable="false"
-                    android:text="Menu Utama" />
+                    android:text="@string/Menu_utama" />
 
                 <LinearLayout
                     android:id="@+id/layout_menu_utama"
@@ -102,7 +102,7 @@
                                 android:layout_width="wrap_content"
                                 android:layout_height="wrap_content"
                                 android:layout_marginTop="8dp"
-                                android:text="Form"
+                                android:text="@string/Form"
                                 android:textColor="@android:color/white"
                                 android:textStyle="bold"/>
                         </LinearLayout>
@@ -135,7 +135,7 @@
                                 android:layout_width="wrap_content"
                                 android:layout_height="wrap_content"
                                 android:layout_marginTop="8dp"
-                                android:text="E-commerse"
+                                android:text="@string/commerse"
                                 android:textColor="@android:color/white"
                                 android:textStyle="bold"/>
                         </LinearLayout>
@@ -167,7 +167,7 @@
                                 android:layout_width="wrap_content"
                                 android:layout_height="wrap_content"
                                 android:layout_marginTop="8dp"
-                                android:text="Konversi Suhu"
+                                android:text="@string/Konversi"
                                 android:textColor="@android:color/white"
                                 android:textStyle="bold"/>
                         </LinearLayout>
@@ -202,7 +202,7 @@
                     android:clickable="false"
                     android:textStyle="bold"
                     android:textSize="48dp"
-                    android:text="Menu Lain" />
+                    android:text="@string/menu_Lain" />
 
                 <LinearLayout
                     android:id="@+id/layout_menu_kedua"
@@ -240,7 +240,7 @@
                                 android:layout_width="wrap_content"
                                 android:layout_height="wrap_content"
                                 android:layout_marginTop="8dp"
-                                android:text="Kalkulator"
+                                android:text="@string/Kalkulator"
                                 android:textColor="@android:color/white"
                                 android:textStyle="bold"/>
                         </LinearLayout>
@@ -273,7 +273,7 @@
                                 android:layout_width="wrap_content"
                                 android:layout_height="wrap_content"
                                 android:layout_marginTop="8dp"
-                                android:text="Profile"
+                                android:text="@string/Profil"
                                 android:textColor="@android:color/white"
                                 android:textStyle="bold"/>
                         </LinearLayout>
@@ -305,7 +305,7 @@
                             <TextView
                                 android:layout_width="wrap_content"
                                 android:layout_height="wrap_content"
-                                android:text="Keluar"
+                                android:text="@string/Keluar"
                                 android:layout_marginTop="8dp"
                                 android:textColor="@android:color/white"
                                 android:textStyle="bold"/>

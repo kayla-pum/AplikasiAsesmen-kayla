@@ -10,7 +10,7 @@
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:id="@+id/etform"
-        android:text="Hasil Form"
+        android:text="@string/Form"
         android:layout_marginTop="10dp"
         android:textStyle="bold"
         app:layout_constraintTop_toTopOf="parent"
@@ -46,7 +46,7 @@
                     android:fontFamily="monospace"
                     android:textStyle="bold"
                     android:textColor="@color/black"
-                    android:text="Nama:"
+                    android:text="@string/nama"
                     android:layout_marginStart="10dp"
                     android:textSize="20dp"/>
 
@@ -56,7 +56,7 @@
                     android:layout_height="wrap_content"
                     android:layout_marginStart="10dp"
                     android:fontFamily="monospace"
-                    android:text="Alamat:"
+                    android:text="@string/alamat"
                     android:textColor="@color/black"
                     android:textSize="20dp"
                     android:textStyle="bold" />
@@ -65,7 +65,7 @@
                     android:layout_height="wrap_content"
                     android:layout_marginStart="10dp"
                     android:id="@+id/frHp"
-                    android:text="Nomor HP"
+                    android:text="@string/hp"
                     android:fontFamily="monospace"
                     android:textStyle="bold"
                     android:textColor="@color/black"
@@ -78,14 +78,14 @@
                     android:textStyle="bold"
                     android:fontFamily="monospace"
                     android:layout_marginStart="10dp"
-                    android:text="Agama:"
+                    android:text="@string/agama"
                     android:textSize="20dp"/>
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:id="@+id/frJeniskelamin"
                     android:layout_marginStart="10dp"
-                    android:text="Jenis Kelamin:"
+                    android:text="@string/Jenis_kelamin"
                     android:textStyle="bold"
                     android:textColor="@color/black"
                     android:fontFamily="monospace"
@@ -99,7 +99,7 @@
                     android:textStyle="bold"
                     android:fontFamily="monospace"
                     android:layout_marginStart="10dp"
-                    android:text="Hobi"
+                    android:text="@string/hobi"
                     android:textSize="20dp"/>
             </LinearLayout>
         </androidx.cardview.widget.CardView>
